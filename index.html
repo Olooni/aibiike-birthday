@@ -1,0 +1,1658 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aibiike's Birthday</title>
+
+    <style>
+
+        /* GENERAL PAGE */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #ffc8da;
+            background-image:
+                radial-gradient(#ffffff55 2px, transparent 2px);
+            background-size: 30px 30px;
+            margin: 0;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        p {
+            color: #9a3959;
+            font-size: 20px;
+            text-align: center;
+            font-style: italic;
+        }
+
+
+        /* BALLOON BIRTHDAY HEADING */
+
+        .balloon-banner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: clamp(3px, 0.8vw, 7px);
+            margin: 25px auto 35px;
+        }
+
+        .balloon-word {
+            display: flex;
+            justify-content: center;
+            gap: clamp(3px, 0.8vw, 7px);
+            white-space: nowrap;
+        }
+
+        .balloon-letter {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            width: clamp(28px, 5.8vw, 50px);
+            height: clamp(44px, 8vw, 65px);
+
+
+
+            border-radius: 50% 50% 45% 45%;
+
+            color: white;
+            font-size: clamp(18px, 3.5vw, 30px);
+            font-weight: bold;
+
+            background: var(--balloon-color);
+
+            box-shadow:
+                inset -5px -7px 10px rgba(0,0,0,0.12),
+                inset 5px 5px 8px rgba(255,255,255,0.5),
+                0 5px 8px rgba(100,40,70,0.15);
+
+            animation: balloonFloat 3s ease-in-out infinite;
+        
+        }
+
+        .balloon-letter:nth-child(4n+1) {
+            --balloon-color: linear-gradient(135deg, #ffb6cf, #ed578f);
+        }
+
+        .balloon-letter:nth-child(4n+2) {
+            --balloon-color: linear-gradient(135deg, #c9c4ff, #8273df);
+        }
+
+        .balloon-letter:nth-child(4n+3) {
+            --balloon-color: linear-gradient(135deg, #ffe7a7, #f3ae47);
+        }
+
+        .balloon-letter:nth-child(4n) {
+            --balloon-color: linear-gradient(135deg, #b5ebd6, #54b999);
+        }
+
+        .balloon-letter::after {
+            content: "";
+            position: absolute;
+            bottom: -6px;
+            width: 8px;
+            height: 9px;
+            background: #d98aa8;
+            clip-path: polygon(0 0, 100% 0, 50% 100%);
+        }
+
+        .balloon-letter:nth-child(2n) {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes balloonFloat {
+            0%, 100% {
+                transform: translateY(0) rotate(-2deg);
+            }
+
+            50% {
+                transform: translateY(-7px) rotate(2deg);
+            }
+        }
+        /* WIDER BALLOONS */
+
+.balloon-letter {
+    width: clamp(32px, 6vw, 55px) !important;
+    height: clamp(48px, 8vw, 68px) !important;
+    font-size: clamp(19px, 3.8vw, 32px) !important;
+}
+
+
+/* MAKE THE ARC */
+
+.balloon-word {
+    align-items: flex-start;
+    gap: 13px;
+}
+
+
+/* AIBIIKE - FIRST ARC */
+
+.balloon-word:nth-child(1) .balloon-letter:nth-child(1) {
+    margin-top: 28px;
+}
+
+.balloon-word:nth-child(1) .balloon-letter:nth-child(2) {
+    margin-top: 13px;
+}
+
+.balloon-word:nth-child(1) .balloon-letter:nth-child(3) {
+    margin-top: 4px;
+}
+
+.balloon-word:nth-child(1) .balloon-letter:nth-child(4) {
+    margin-top: 0;
+}
+
+.balloon-word:nth-child(1) .balloon-letter:nth-child(5) {
+    margin-top: 4px;
+}
+
+.balloon-word:nth-child(1) .balloon-letter:nth-child(6) {
+    margin-top: 13px;
+}
+
+.balloon-word:nth-child(1) .balloon-letter:nth-child(7) {
+    margin-top: 28px;
+}
+
+
+/* HAPPY - SECOND ARC */
+
+.balloon-word:nth-child(2) .balloon-letter:nth-child(1),
+.balloon-word:nth-child(2) .balloon-letter:nth-child(5) {
+    margin-top: 18px;
+}
+
+.balloon-word:nth-child(2) .balloon-letter:nth-child(2),
+.balloon-word:nth-child(2) .balloon-letter:nth-child(4) {
+    margin-top: 5px;
+}
+
+.balloon-word:nth-child(2) .balloon-letter:nth-child(3) {
+    margin-top: 0;
+}
+
+
+/* BIRTHDAY - THIRD ARC */
+
+.balloon-word:nth-child(3) .balloon-letter:nth-child(1),
+.balloon-word:nth-child(3) .balloon-letter:nth-child(8) {
+    margin-top: 28px;
+}
+
+.balloon-word:nth-child(3) .balloon-letter:nth-child(2),
+.balloon-word:nth-child(3) .balloon-letter:nth-child(7) {
+    margin-top: 13px;
+}
+
+.balloon-word:nth-child(3) .balloon-letter:nth-child(3),
+.balloon-word:nth-child(3) .balloon-letter:nth-child(6) {
+    margin-top: 4px;
+}
+
+.balloon-word:nth-child(3) .balloon-letter:nth-child(4),
+.balloon-word:nth-child(3) .balloon-letter:nth-child(5) {
+    margin-top: 0;
+}
+
+
+        /* INTRODUCTION */
+
+        .intro {
+            color: #9a3959;
+            font-size: 20px;
+            text-align: center;
+            font-style: italic;
+            margin-top: 35px;
+        }
+
+
+        /* BUTTONS */
+
+        button {
+            background-color: #E8A6B8;
+            color: white;
+            font-size: 18px;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            display: block;
+            margin: 30px auto;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #960c31;
+        }
+
+        #message {
+            display: none;
+            color: #9a3959;
+            font-size: 22px;
+        }
+
+
+        /* BIRTHDAY PHOTO ROPES */
+
+        .gallery {
+            position: relative;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+
+            grid-auto-rows: 280px;
+
+            column-gap: 25px;
+            row-gap: 65px;
+
+            justify-items: center;
+
+            max-width: 1100px;
+            width: 100%;
+
+            margin: 45px auto 80px;
+            padding: 0 10px 30px;
+
+            /*
+              Horizontal ropes repeat automatically.
+              Each new grid row gets another rope.
+            */
+
+            background-image: repeating-linear-gradient(
+                to bottom,
+                transparent 0,
+                transparent 17px,
+                #a77c80 17px,
+                #a77c80 20px,
+                transparent 20px,
+                transparent 345px
+            );
+        }
+
+
+        /* INSTAX PHOTO FRAME */
+
+        .instax {
+            position: relative;
+
+            width: 190px;
+            height: 245px;
+
+            margin-top: 35px;
+
+            padding: 10px 10px 15px;
+
+            background: #fffdf9;
+
+            box-shadow: 0 6px 18px rgba(80,40,50,0.2);
+
+            transition: transform 0.3s;
+
+            justify-self: center;
+            align-self: start;
+        }
+
+
+        /* HANGING STRING */
+
+        .instax::before {
+            content: "";
+
+            position: absolute;
+
+            top: -17px;
+            left: 50%;
+
+            height: 17px;
+
+            border-left: 2px solid #9c8074;
+        }
+
+
+        /* WOODEN CLIP */
+
+        .instax::after {
+            content: "";
+
+            position: absolute;
+
+            top: -10px;
+            left: 50%;
+
+            transform: translateX(-50%);
+
+            width: 14px;
+            height: 20px;
+
+            background: #d5b17d;
+
+            border: 1px solid #b48d61;
+            border-radius: 3px;
+
+            z-index: 2;
+        }
+
+
+        /* PHOTO */
+
+        .instax img {
+            display: block;
+
+            width: 100%;
+            height: 190px;
+
+            object-fit: cover;
+
+            cursor: pointer;
+        }
+
+
+        /* PHOTO DATE */
+
+        .instax p {
+            font-size: 14px;
+            color: #8d6572;
+            text-align: center;
+            margin: 12px 0 0;
+        }
+
+
+        /* RANDOM PHOTO ANGLES */
+
+        .instax:nth-child(3n+1) {
+            transform: rotate(-5deg);
+        }
+
+        .instax:nth-child(3n+2) {
+            transform: rotate(3deg);
+        }
+
+        .instax:nth-child(3n) {
+            transform: rotate(-3deg);
+        }
+
+        .instax:hover {
+            transform: translateY(-12px) rotate(0deg);
+            z-index: 5;
+        }
+
+
+        /* FULL-SCREEN PHOTO VIEWER */
+
+        #photo-view {
+            display: none;
+
+            position: fixed;
+            top: 0;
+            left: 0;
+
+            width: 100%;
+            height: 100%;
+
+            background: rgba(0, 0, 0, 0.85);
+
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+
+            z-index: 1000;
+        }
+
+
+        /* PHOTO CARD */
+
+        #photo-card {
+            width: min(82vw, 380px);
+            height: min(65vh, 500px);
+            min-height: 280px;
+
+            perspective: 1000px;
+
+            touch-action: pan-y;
+            user-select: none;
+        }
+
+        #photo-card-inner {
+            position: relative;
+
+            width: 100%;
+            height: 100%;
+
+            transform-style: preserve-3d;
+
+            transition:
+                transform 0.9s cubic-bezier(0.65, 0, 0.35, 1);
+        }
+
+
+        /* LEFT AND RIGHT FLIP */
+
+        #photo-card.flipped-left #photo-card-inner {
+            transform: rotateY(-180deg);
+        }
+
+        #photo-card.flipped-right #photo-card-inner {
+            transform: rotateY(180deg);
+        }
+
+
+        /* FRONT AND BACK */
+
+        .photo-side {
+            position: absolute;
+
+            width: 100%;
+            height: 100%;
+
+            box-sizing: border-box;
+
+            padding: 15px;
+
+            background: white;
+
+            border-radius: 15px;
+
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+
+        .photo-front {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #large-photo {
+            width: 100%;
+            height: 100%;
+
+            object-fit: contain;
+
+            border-radius: 10px;
+
+            pointer-events: none;
+        }
+
+        .photo-back {
+            transform: rotateY(180deg);
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #photo-wish {
+            color: #9a3959;
+            font-size: 21px;
+            padding: 20px;
+            line-height: 1.5;
+        }
+
+
+        /* SWIPE INSTRUCTION */
+
+        .swipe-hint {
+            color: white;
+            font-size: 16px;
+            margin-top: 25px;
+        }
+
+
+        /* MOBILE LAYOUT */
+
+        @media (max-width: 600px) {
+
+            body {
+                padding: 12px;
+            }
+
+            .gallery {
+                column-gap: 15px;
+                row-gap: 65px;
+            }
+
+            .instax {
+                width: 190px;
+            }
+
+            #photo-wish {
+                font-size: 21px;
+            }
+
+        }
+/* SECRET LETTER SECTION */
+
+.letter-section {
+    text-align: center;
+    margin: 100px auto;
+    padding: 20px;
+}
+
+.letter-section h2 {
+    color: #9a4463;
+    font-size: 35px;
+}
+
+.letter-subtitle {
+    color: #a9657e;
+    font-size: 18px;
+}
+
+
+/* ENVELOPE */
+
+button.envelope-button {
+    position: relative;
+
+    display: block;
+
+    width: 260px;
+    height: 170px;
+
+    padding: 0;
+    margin: 35px auto 10px;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    cursor: pointer;
+}
+
+button.envelope-button:hover {
+    background: transparent;
+}
+
+
+/* ENVELOPE BODY */
+
+.envelope-body {
+    position: absolute;
+
+    inset: 20px 0 0;
+
+    background: #f6a9c2;
+
+    border-radius: 8px;
+
+    box-shadow: 0 8px 20px rgba(100,40,70,0.2);
+
+    z-index: 1;
+}
+
+
+/* ENVELOPE FRONT */
+
+.envelope-pocket {
+    position: absolute;
+
+    inset: 20px 0 0;
+
+    background: linear-gradient(
+        135deg,
+        #ee91b0,
+        #f6bbcd
+    );
+
+    clip-path: polygon(
+        0 0,
+        50% 58%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+
+    border-radius: 0 0 8px 8px;
+
+    z-index: 3;
+}
+
+
+/* ENVELOPE FLAP */
+
+.envelope-flap {
+    position: absolute;
+
+    top: 20px;
+    left: 0;
+
+    width: 100%;
+    height: 85px;
+
+    background: #f9c5d5;
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        50% 100%
+    );
+
+    transform-origin: top;
+
+    transition: transform 0.7s ease;
+
+    z-index: 4;
+}
+
+
+/* HEART SEAL */
+
+.envelope-seal {
+    position: absolute;
+
+    top: 85px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 42px;
+    height: 42px;
+
+    background: #c94d7a;
+
+    color: white;
+
+    border-radius: 50%;
+
+    font-size: 25px;
+
+    z-index: 5;
+}
+
+
+/* ENVELOPE OPEN ANIMATION */
+
+.letter-area.open .envelope-flap {
+    transform: rotateX(180deg);
+}
+
+.letter-area.open .envelope-seal {
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+
+/* LOVE LETTER */
+
+.love-letter {
+    display: none;
+
+    width: min(92%, 540px);
+
+    margin: 30px auto;
+
+    padding: 30px;
+
+    background: #fffaf5;
+
+    border: 2px solid #f1c6d3;
+
+    border-radius: 8px;
+
+    box-shadow: 0 8px 25px rgba(100,40,70,0.15);
+
+    text-align: left;
+}
+
+
+/* SHOW LETTER */
+
+.letter-area.open .love-letter {
+    display: block;
+
+    animation: letterAppear 0.9s ease forwards;
+}
+
+
+/* LETTER TEXT */
+
+.love-letter p {
+    color: #8d5368;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    text-align: left;
+
+    font-style: italic;
+}
+
+.love-letter .letter-greeting {
+    font-size: 23px;
+    font-weight: bold;
+    color: #a13f65;
+}
+
+.love-letter .letter-signature {
+    text-align: center;
+    color: #b34f77;
+    font-size: 20px;
+    margin-top: 30px;
+}
+
+.love-letter .letter-ending {
+    text-align: right;
+    color: #b34f77;
+}
+
+
+/* LETTER APPEARANCE */
+
+@keyframes letterAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+/* Floating hearts and balloons */
+
+#floating-sky {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 999;
+}
+
+.floating-item {
+    position: absolute;
+    bottom: -80px;
+    font-size: 35px;
+    cursor: pointer;
+    pointer-events: auto;
+    user-select: none;
+    animation: float-up 10s linear forwards;
+    transition: transform 0.3s;
+}
+
+.floating-item:hover {
+    transform: scale(1.4);
+}
+
+@keyframes float-up {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    90% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(25deg);
+        opacity: 0;
+    }
+}
+#letter-popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(80, 20, 45, 0.35);
+    z-index: 2000;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.letter {
+    position: relative;
+    background: #fff0f5;
+    width: 280px;
+    padding: 35px 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+
+    animation: letter-open 0.4s ease;
+}
+
+#letter-text {
+    color: #9a4463;
+    font-size: 20px;
+    font-style: italic;
+}
+
+#letter-song {
+    color: #a9657e;
+    font-size: 13px;
+}
+
+#close-letter {
+    position: absolute;
+    top: 8px;
+    right: 10px;
+
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: none;
+    background: transparent;
+
+    color: #9a4463;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+@keyframes letter-open {
+    from {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+.birthday-balloon {
+    position: absolute;
+    width: 65px;
+    height: 80px;
+    border-radius: 50% 50% 45% 45%;
+    background: radial-gradient(
+        circle at 30% 25%,
+        #ffe5f0,
+        #f18aaf 55%,
+        #bd4778
+    );
+    box-shadow: inset -8px -5px 12px rgba(120, 30, 70, 0.2),
+                0 3px 12px rgba(180, 70, 120, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+    text-shadow: 1px 2px 3px #a94770;
+}
+
+.birthday-balloon::after {
+    content: "";
+    position: absolute;
+    bottom: -9px;
+    left: 28px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 10px solid #d76c98;
+}
+
+.birthday-balloon::before {
+    content: "";
+    position: absolute;
+    width: 1px;
+    height: 45px;
+    background: #c77b9c;
+    top: 88px;
+}
+.balloon-digit {
+    display: inline-block !important;
+    width: auto !important;
+    height: auto !important;
+    padding: 0 !important;
+
+    background: linear-gradient(
+        120deg,
+        #fff5fa 0%,
+        #ffdeeb 12%,
+        #f58ab7 25%,
+        #ffe8f2 38%,
+        #d94e89 52%,
+        #ffb6d2 68%,
+        #fff5fa 82%,
+        #e65c98 100%
+    ) !important;
+
+    background-clip: text !important;
+    -webkit-background-clip: text !important;
+
+    color: transparent !important;
+    -webkit-text-fill-color: transparent !important;
+
+    font-size: 100px !important;
+    font-weight: 900 !important;
+    font-style: normal !important;
+
+    -webkit-text-stroke: 2px #e77ca7;
+
+    filter: drop-shadow(2px 4px 4px rgba(140, 35, 80, 0.3));
+}
+.balloon-digit {
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+.balloon-digit::before,
+.balloon-digit::after {
+    content: none !important;
+    display: none !important;
+}
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- BALLOON BIRTHDAY TITLE -->
+
+    <div class="balloon-banner">
+
+        <div class="balloon-word">
+
+            <span class="balloon-letter">A</span>
+            <span class="balloon-letter">I</span>
+            <span class="balloon-letter">B</span>
+            <span class="balloon-letter">I</span>
+            <span class="balloon-letter">I</span>
+            <span class="balloon-letter">K</span>
+            <span class="balloon-letter">E</span>
+
+        </div>
+
+
+        <div class="balloon-word">
+
+            <span class="balloon-letter">H</span>
+            <span class="balloon-letter">A</span>
+            <span class="balloon-letter">P</span>
+            <span class="balloon-letter">P</span>
+            <span class="balloon-letter">Y</span>
+
+        </div>
+
+
+        <div class="balloon-word">
+
+            <span class="balloon-letter">B</span>
+            <span class="balloon-letter">I</span>
+            <span class="balloon-letter">R</span>
+            <span class="balloon-letter">T</span>
+            <span class="balloon-letter">H</span>
+            <span class="balloon-letter">D</span>
+            <span class="balloon-letter">A</span>
+            <span class="balloon-letter">Y</span>
+            
+        </div>
+        <div class="balloon-word">
+    <span class="balloon-letter balloon-digit">2</span>
+    <span class="balloon-letter balloon-digit">0</span>
+</div>
+    </div>
+
+
+    <!-- INTRODUCTION -->
+
+    <p class="intro">
+        A little surprise made just for you. ♡
+    </p>
+
+
+    <!-- BIRTHDAY BUTTON -->
+
+    <button id="surprise-button">
+        Open my surprise ♡
+    </button>
+
+
+    <p id="message">
+        С 20 днем рождения, Жаным! ❤️
+    </p>
+
+
+    <!-- PHOTO GALLERY -->
+
+    <div class="gallery">
+
+
+        <div class="instax">
+
+            <img
+                src="photos/photo1.jpeg"
+                alt="Our first memory"
+                loading="lazy"
+                data-wish="Every moment with you becomes my favourite memory.
+                I love you so much, happy bithday my Janym, with love your Medet❤️"
+                onclick="openPhoto(this)"
+            >
+
+            <p>August 14, 2025</p>
+
+        </div>
+
+        <div class="instax">
+
+            <img
+                src="photos/photo4.jpeg"
+                alt="Another special memory"
+                loading="lazy"
+                data-wish="Пусть твой мир будет ярким и светлым, а рядом всегда будут те, кому важно быть с тобой вместе! Люблю безмерно❤️ 
+Твоя мама."
+                onclick="openPhoto(this)"
+            >
+
+            <p>October 05, 2025</p>
+
+        </div>
+        <div class="instax">
+
+            <img
+                src="photos/photo5.jpeg"
+                alt="Another special memory"
+                loading="lazy"
+                data-wish="Что бы не происходило я всегда за твою команду доча! Ты моя принцесса навсегда! Люблю, скучаю❤️
+        Твой папа."
+                onclick="openPhoto(this)"
+            >
+
+            <p>October 05, 2025</p>
+
+        </div>
+        <div class="instax">
+
+            <img
+                src="photos/photo7.jpeg"
+                alt="Another special memory"
+                loading="lazy"
+                data-wish="С днем рождения, наше солнышко ☀️ Будь здорова, счастлива, любима и бесконечно влюблена в свою жизнь! ❤️"
+                onclick="openPhoto(this)"
+            >
+
+            <p>October 05, 2025</p>
+
+        </div>
+        <div class="instax">
+
+            <img
+                src="photos/photo6.jpeg"
+                alt="Another special memory"
+                loading="lazy"
+                data-wish="С днём рождения! Счастья, любви и исполнения всех желаний!🤍✨ 
+Безумно рада что наша дружба продолжается из года в год и надеюсь так будет и дальше, люблю тебя сильно!❤️‍🔥"
+                onclick="openPhoto(this)"
+            >
+
+            <p>October 05, 2025</p>
+
+        </div>
+        
+        <div class="instax">
+
+            <img
+                src="photos/photo11.jpg"
+                alt="Another special memory"
+                loading="lazy"
+                data-wish="С днём рождения тебя, родная🥳❤️‍🔥
+Я очень рада что мы когда-то познакомились будучи совсем маленькими. И я надеюсь наша дружба будет жить до конца наших дней🫂🫂
+Я тебя очень сильно люблю, ценю и скучаю по тебе!❤️❤️❤️"
+                 onclick="openPhoto(this)"
+            >
+
+            <p>October 05, 2025</p>
+
+        </div>
+        <div class="instax">
+
+            <img
+                src="photos/photo8.jpeg"
+                alt="Another special memory"
+                loading="lazy"
+                data-wish="С днём рождения, любимая Айбике! Желаю тебе всегда оставаться такой же нежной, искренней и счастливой малышкой! Пусть в твоей жизни будет как можно больше радостных моментов, ярких впечатлений и поводов для улыбки. Я очень рада, что мы с тобой познакомились. Желаю тебе огромного женского счастья, любви с Медетом!Очень тебя люблю! ❤️❤️❤️🥳🥳🥳😘😘😘"
+                onclick="openPhoto(this)"
+            >
+
+            <p>October 05, 2025</p>
+
+        </div>
+        <div class="instax">
+
+            <img
+                src="photos/photo9.jpeg"
+                alt="Another special memory"
+                loading="lazy"
+                data-wish="Пусть всегда всё в жизни складывается наилучшим образом, а все мечты сбываются и  рядом всегда будут твои любящие люди, на которых ты можешь положиться. Чаще улыбайся и верь в себя, ведь ты ВСЕ сможешь.И не теряй свою изюминку, потому что именно за это мы тебя любим. Люблю тебя, мурмурка❤️"
+                onclick="openPhoto(this)"
+            >
+
+            <p>October 05, 2025</p>
+
+        </div>
+        <div class="instax">
+
+            <img
+                src="photos/photo10.jpeg"
+                alt="Another special memory"
+                loading="lazy"
+                data-wish="С днем рождения, бро. Пусть твоя жизнь будет наполнена 😂, 😇, 💸 и тд. Береги здоровье, больше не 😷. Будьте 😇 с Медетом. Ты классная 👩🏻‍🐰‍👩🏽 и заслуживаешь всего самого хорошего в этой жизни и пусть все твои враги 💀. Ты мне как младшая 👧🏻, желаю тебе 🍀 во всем, пусть каждое твое решение будет ✅, каждый экзамен 🪽, и каждая ставка 🎰. Люблю бро🤍"
+                 onclick="openPhoto(this)"
+            >
+
+            <p>October 05, 2025</p>
+
+        </div>
+        <div class="instax">
+
+            <img
+                src="photos/photo12.jpeg"
+                alt="Another special memory"
+                loading="lazy"
+                data-wish="С днем рождения💗 Желаю тебе настоящего счастья, искренней любви и людей, которые будут ценить тебя по настоящему. Пусть все твои мечты сбываются, глаза всегда сияют от радости, а жизнь дарит как можно больше прекрасных моментов. Никогда не теряй свою улыбку и оставайся такой же прекрасной💕"
+                 onclick="openPhoto(this)"
+            >
+
+            <p>October 05, 2025</p>
+
+        </div>
+
+    </div>
+    <!-- SECRET LOVE LETTER -->
+
+<section class="letter-section">
+
+    <h2>A little letter just for you my love ♡</h2>
+
+    <p class="letter-subtitle">
+        Я хочу тебе сказать...
+    </p>
+
+    <div class="letter-area" id="letter-area">
+
+        <button
+            type="button"
+            class="envelope-button"
+            id="envelope-button"
+            aria-expanded="false"
+        >
+
+            <span class="envelope-body"></span>
+
+            <span class="envelope-flap"></span>
+
+            <span class="envelope-pocket"></span>
+
+            <span class="envelope-seal">♡</span>
+
+        </button>
+
+        <p class="envelope-hint">
+            Нажми на конверт чотбы открыть его♡
+        </p>
+
+
+        <!-- THE LETTER -->
+
+        <div class="love-letter" id="love-letter">
+
+            <p class="letter-greeting">
+                Моя любимая Айбийке,
+            </p>
+
+            <p>
+                Я хотел бы чтобы этот небольшой подарок принес столько же же хороших 
+                эмоций сколько я чуствую когда ты рядом со мной.
+            </p>
+
+            <p>
+                Каждое воспоминание рядом с тобой откладываюся в специальную полочку
+                под названием "самые лучшие моменты моей жизни" и я хочу чтобы их было как можно больше.
+            </p>
+
+            <p>
+                Желаю тебе всего самого наилучшего желаю чтобы ты была счастлива и чтобы твоя жизнь была наполнена только радостью и любовью и надеюсь я и дальше буду радовать тебя и наполняь ее счасьтем и любовью.
+            </p>
+
+            <p>
+                Спасибо что ты есть у меня.
+            </p>
+
+            <p class="letter-signature">
+                С днем рождения, Жаным! ❤️
+                <br>
+                Люблю тебя очень сильно.
+            </p>
+
+            <p class="letter-ending">
+                Со всей любовью что у меня есть ♡
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- FULL-SCREEN PHOTO VIEWER -->
+
+    <div id="photo-view">
+
+        <div id="photo-card">
+
+            <div id="photo-card-inner">
+
+
+                <!-- FRONT: PHOTO -->
+
+                <div class="photo-side photo-front">
+
+                    <img id="large-photo" alt="Enlarged memory">
+
+                </div>
+
+
+                <!-- BACK: WISH -->
+
+                <div class="photo-side photo-back">
+
+                    <p id="photo-wish"></p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+        <p class="swipe-hint">
+            Swipe left or right to reveal my wish ♡
+        </p>
+
+    </div>
+<div id="floating-sky"></div>
+<div id="letter-popup">
+    <div class="letter">
+        <button id="close-letter">×</button>
+
+        <p id="letter-text"></p>
+
+        <p id="letter-song"></p>
+    </div>
+</div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+
+        /* BIRTHDAY BUTTON */
+
+        let button = document.querySelector("#surprise-button");
+
+        let message = document.querySelector("#message");
+
+
+        button.addEventListener("click", function() {
+
+            message.style.display = "block";
+
+            button.textContent = "Ну люююблююю я тебяяяяяя";
+
+        });
+
+
+
+        /* OPEN FULL-SCREEN PHOTO */
+
+        function openPhoto(photo) {
+
+            let viewer = document.querySelector("#photo-view");
+
+            let largePhoto = document.querySelector("#large-photo");
+
+            let wish = document.querySelector("#photo-wish");
+
+            let card = document.querySelector("#photo-card");
+
+
+            // Display the selected photo
+
+            largePhoto.src = photo.src;
+
+
+            // Display its individual birthday wish
+
+            wish.textContent = photo.dataset.wish;
+
+
+            // Reset the card to its original position
+
+            card.classList.remove("flipped-left", "flipped-right");
+
+
+            // Open the viewer
+
+            viewer.style.display = "flex";
+
+        }
+
+
+
+        /* SWIPE FUNCTIONALITY */
+
+        let card = document.querySelector("#photo-card");
+
+        let startX = null;
+
+        let activePointerId = null;
+
+
+        // Remember where the swipe starts
+
+        card.addEventListener("pointerdown", function(event) {
+
+            if (event.pointerType === "mouse" && event.button !== 0) {
+                return;
+            }
+
+            startX = event.clientX;
+
+            activePointerId = event.pointerId;
+
+            card.setPointerCapture(event.pointerId);
+
+        });
+
+
+        // Check where the swipe ends
+
+        card.addEventListener("pointerup", function(event) {
+
+            if (startX === null || event.pointerId !== activePointerId) {
+                return;
+            }
+
+            let distance = event.clientX - startX;
+
+            startX = null;
+
+            activePointerId = null;
+
+
+            // Ignore small movements
+
+            if (Math.abs(distance) < 50) {
+                return;
+            }
+
+
+            // Check whether the card is already flipped
+
+            let isFlipped =
+                card.classList.contains("flipped-left") ||
+                card.classList.contains("flipped-right");
+
+
+            if (isFlipped) {
+
+                // Return to the original photo
+
+                card.classList.remove("flipped-left", "flipped-right");
+
+            }
+
+            else if (distance < 0) {
+
+                // Swipe left
+
+                card.classList.add("flipped-left");
+
+            }
+
+            else {
+
+                // Swipe right
+
+                card.classList.add("flipped-right");
+
+            }
+
+        });
+
+
+        // Reset if the browser cancels the gesture
+
+        card.addEventListener("pointercancel", function() {
+
+            startX = null;
+
+            activePointerId = null;
+
+        });
+
+
+
+        /* CLOSE FULL-SCREEN VIEWER */
+
+        let viewer = document.querySelector("#photo-view");
+
+
+        viewer.addEventListener("click", function(event) {
+
+            // Close only when clicking the dark background
+
+            if (event.target === viewer) {
+
+                viewer.style.display = "none";
+
+            }
+
+        });
+
+
+
+        /* CLOSE WITH ESCAPE KEY */
+
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "Escape") {
+
+                viewer.style.display = "none";
+
+            }
+
+        });
+
+        // SECRET LETTER
+
+// 1. Your love messages
+let loveMessages = [
+    {
+        text: "Ты - моя самая любимая муся",
+        song: "Личное послание ♡"
+    },
+    {
+        text: "You are the best part of my everyday.",
+        song: "A little reminder for you"
+    },
+    {
+        text: "Если бы я мог, я бы стал огромной подушкой, чтобы ты могла спать на мне всю ночь.",
+        song: "Личное послание ♡"
+    },
+    {
+        text: "You make even the ordinary days feel magical.",
+        song: "A little reminder for you"
+    },
+    {
+        text: "Я хочу быть причиной твоей улыбки каждый день.",
+        song: "Личное послание ♡"
+    },
+    {
+        text: "You are my favorite hello",
+        song: "A little reminder for you"
+    },
+    {
+        text: "Если бы счастье было человеком, оно было бы тобой.",
+        song: "Личное послание ♡"
+    },
+    {
+        text: "I found my favorite place in your arms.",
+        song: "A little reminder for you"
+    },
+    {
+        text: "Ты делаешь мою жизнь теплее одним своим существованием.",
+        song: "Личное послание ♡"
+    },
+    {
+        text: "I hope you see yourself through my eyes.",
+        song: "A little reminder for you"
+    },
+    {
+        text: "Я снова и снова влюбляюсь в тебя.",
+        song: "Личное послание ♡"
+    },
+    {
+        text: "No matter where life takes us, I want you beside me.",
+        song: "A little reminder for you"
+    },
+    {
+        text: "Твой смех - мой самый любимый звук.",
+        song: "Личное послание ♡"
+    },
+    {
+        text: "Мен сени сүйөм, сен менин жашоомдун эң жакшы бөлүгүңсүң.",
+        song: "A little reminder for you"
+    },
+    {
+        text: "Я хочу собирать с тобой воспоминания всю жизнь.",
+        song: "Личное послание ♡"
+    },
+    {
+        text: "You are loved more than you will ever know.",
+        song: "A little reminder for you"
+    },
+    {
+        text: "Мен сені жақсы көрем, ботақаным.",
+        song: "Личное послание ♡"
+    },
+    {
+        text: "My heart feels at home whenever I'm with you.",
+        song: "A little reminder for you"
+    },
+    {
+        text: "Я надеюсь, что каждый твой день будет таким же прекрасным, как ты.",
+        song: "Личное послание ♡"
+    },
+    {
+        text: "In every lifetime, I would look for you.",
+        song: "A little reminder for you"
+    }
+];
+
+
+// 2. Envelope
+let letterArea = document.querySelector("#letter-area");
+let envelopeButton = document.querySelector("#envelope-button");
+
+envelopeButton.addEventListener("click", function() {
+
+    let isOpen = letterArea.classList.toggle("open");
+
+    envelopeButton.setAttribute("aria-expanded", isOpen);
+
+    let seal = envelopeButton.querySelector(".envelope-seal");
+
+    seal.textContent = isOpen ? "♥" : "♡";
+});
+
+
+// 3. Floating objects
+let sky = document.querySelector("#floating-sky");
+
+let objects = ["❤️", "💕", "💗", "🎈", "💖", "🎂", "🎁"];
+
+function createFloatingObject() {
+
+    let item = document.createElement("span");
+
+    item.classList.add("floating-item");
+
+let randomObject = Math.floor(Math.random() * objects.length);
+
+if (randomObject === 3) {
+    item.classList.add("birthday-balloon");
+    item.textContent = "20";
+} else {
+    item.textContent = objects[randomObject];
+}
+    item.style.left = Math.random() * 90 + "%";
+
+    item.style.animationDuration = (7 + Math.random() * 5) + "s";
+
+    sky.appendChild(item);
+
+    item.addEventListener("click", function() {
+
+        let randomIndex = Math.floor(Math.random() * loveMessages.length);
+
+        let message = loveMessages[randomIndex];
+
+        document.querySelector("#letter-text").textContent = message.text;
+
+        document.querySelector("#letter-song").textContent = message.song;
+
+        document.querySelector("#letter-popup").style.display = "flex";
+
+        item.remove();
+    });
+
+    setTimeout(function() {
+        item.remove();
+    }, 12000);
+}
+
+
+// 4. Close letter
+let closeLetter = document.querySelector("#close-letter");
+
+closeLetter.addEventListener("click", function() {
+    document.querySelector("#letter-popup").style.display = "none";
+});
+
+
+// 5. Start floating objects
+setInterval(createFloatingObject, 1500);
+   </script>
+
+</body>
+</html>
